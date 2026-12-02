@@ -58,7 +58,8 @@ function updateCartView() {
     removeButton.setAttribute("aria-label", `Remove ${item.name} from cart`);
     name.textContent = item.name;
     details.textContent = `${item.quantity} × ${currencyFormatter.format(item.price)}`;
-    removeButton.addEventListener("click", () => {
+    removeButton.addEventListener("click", (event) => {
+      event.stopPropagation();
       cartItems.splice(cartItems.indexOf(item), 1);
       updateCartView();
     });
