@@ -101,7 +101,7 @@ button {
   grid-column: 1 / -1;
   margin: 0;
   font-size: 1.05rem;
-  font-weight: 600;
+  font-weight: 900;
   letter-spacing: -0.025em;
   line-height: 1.35;
 }
@@ -131,7 +131,8 @@ button {
 .product-card__button {
   grid-column: 2;
   display: flex;
-  width: auto;
+  width: 150px;
+  justify-self:end;
   min-height: 2.9rem;
   align-items: center;
   justify-content: center;
